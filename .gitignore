@@ -1,0 +1,22 @@
+# Android / Gradle build outputs
+*.iml
+.gradle/
+.kotlin/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/app/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# Server runtime data files
+server/*.sqlite
+server/*.json
+server/*.dat
+server/*.tmp

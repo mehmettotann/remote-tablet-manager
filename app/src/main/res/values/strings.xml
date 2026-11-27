@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Remote Tablet Manager</string>
+    <string name="accessibility_service_label">Uzaktan Tablet Dokunma ve Kontrol Servisi</string>
+    <string name="accessibility_service_description">Telefonunuzdan gelen dokunma, kaydırma ve sistem tuşu (Geri, Ana Ekran, Son Uygulamalar) komutlarını tablette uygular.</string>
+    <string name="device_admin_description">Kiosk modu (uygulama sabitleme) ve uzaktan ekran kilitleme yetkisi sağlar.</string>
+</resources>
