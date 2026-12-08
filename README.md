@@ -87,4 +87,4 @@
 ---
 
 ## 📄 Lisans
-Bu proje açık kaynaklı olarak paylaşılmıştır. Eğitim, kişisel projeler ve kurumsal iç saha cihaz yönetimi sistemlerinde özgürce kullanılabilir ve geliştirilebilir.
+Bu proje tamamen açık kaynaklıdır ve [MIT Lisansı](LICENSE) altında paylaşılmıştır. Eğitim, kişisel projeler ve kurumsal iç saha cihaz yönetimi sistemlerinde özgürce kullanılabilir, değiştirilebilir ve geliştirilebilir.
